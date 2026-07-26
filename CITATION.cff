@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use HybridISL, please cite the software and the accompanying Software Impacts article."
+title: "HybridISL: Real-time Indian Sign Language recognition software"
+version: 1.0.0
+date-released: 2026-07-26
+license: MIT
+authors:
+  - family-names: Mukherjee
+    given-names: Mehuli
+    email: mehulimukherjee@pesu.pes.edu
+    affiliation: PES University
+  - family-names: Uma
+    given-names: D
+    affiliation: PES University
+  - family-names: Thenmozhi
+    given-names: S
+    affiliation: PES University
+repository-code: "https://github.com/mehulirimi15/HybridISL"

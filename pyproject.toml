@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hybridisl"
+version = "1.0.0"
+description = "Research software for real-time Indian Sign Language recognition using MediaPipe, LSTM, ResNet and DTW"
+readme = "README.md"
+requires-python = ">=3.10,<3.12"
+license = {text = "MIT"}
+authors = [{name="Mehuli Mukherjee", email="mehulimukherjee@pesu.pes.edu"}]
+keywords = ["Indian Sign Language", "computer vision", "DTW", "LSTM", "MediaPipe"]
+classifiers = ["Programming Language :: Python :: 3", "License :: OSI Approved :: MIT License"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
