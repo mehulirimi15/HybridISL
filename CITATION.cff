@@ -9,10 +9,5 @@ authors:
     given-names: Mehuli
     email: mehulimukherjee@pesu.pes.edu
     affiliation: PES University
-  - family-names: Uma
-    given-names: D
-    affiliation: PES University
-  - family-names: Thenmozhi
-    given-names: S
-    affiliation: PES University
 repository-code: "https://github.com/mehulirimi15/HybridISL"
+url: "https://github.com/mehulirimi15/HybridISL/releases/tag/v1.0.0"
